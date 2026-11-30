@@ -67,6 +67,65 @@
         <h2 class="section-title">Projetos</h2>
 
         <div class="projetos-container">
+
+          <!-- Card: Controlador de Nivel -->
+
+          <article class="projeto-card">
+            <header class="projeto-header">
+              <h3 class="projeto-titulo">
+                Controlador de Nivel de Bomba de Água com Alerta Sonoro e Visual
+              </h3>
+              <div class="projeto-meta">
+                2026 • ESP32, Sensor HC-SR04, Réler, LED, Buzzer
+              </div>
+            </header>
+
+            <p>
+              Sistema embarcado de monitoramento e controle automático do nível de água de um reservatório, desenvolvido para a disciplina de Software em Tempo Real, do curso de Engenharia da Computação da Universidade Federal do Ceará (UFC) - Campus Sobral.
+
+O projeto utiliza um ESP32, um sensor ultrassônico HC-SR04, LEDs indicadores, um módulo relé e um buzzer. O firmware, escrito em C++ com o framework Arduino e FreeRTOS, divide a aquisição, o controle, a supervisão e a telemetria em tarefas concorrentes com diferentes prioridades.
+
+Na bancada, o módulo relé representa o acionamento de uma bomba de abastecimento. Uma interface supervisória web, mantida em um repositório separado, recebe a telemetria do ESP32 pela porta USB e apresenta uma representação animada do sistema.
+            </p>
+
+            <div class="projeto-imagens">
+              <div class="projeto-imagens">
+              <img
+                src="img/projeto-controlador-nivel/cn1.jpeg"
+                alt="Ilustração do projeto"
+              />
+              <img
+                src="img/projeto-controlador-nivel/cn2.png"
+                alt="Ilustração do projeto"
+              />
+            </div>
+            <div class="projeto-imagens">
+              <img
+                src="img/projeto-controlador-nivel/cn3.jpeg"
+                alt="Ilustração do projeto"
+              />
+              <img
+                src="img/projeto-controlador-nivel/cn4.png"
+                alt="Ilustração do projeto"
+              />
+            </div>
+
+            <div class="actions">
+              <a
+                href="https://github.com/jivoneto999/BombaProjeto"
+                class="btn"
+                target="_blank"
+                >GitHub</a
+              >
+              <a
+                href="https://jivoneto999.github.io/BombaSite/"
+                class="btn"
+                target="_blank"
+                >Site Interativo</a
+              >
+            </div>
+          </article>
+
           <!-- Card: Esteira -->
           <article class="projeto-card">
             <header class="projeto-header">
